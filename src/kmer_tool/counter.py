@@ -13,5 +13,3 @@ def count_kmers(text, k) :
     return freqWords
     '''
     return words
-
-print(count_kmers("ACGTTCGTTC", 3))
