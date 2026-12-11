@@ -45,9 +45,8 @@ def main():
             header = handle.readline().strip()
 
     # You probably don't want to print them! Think about what we want to do with these counts.
-    counts = {'counts': counts}
     with open(args.output, 'w') as f:
-        f.write(counts)
+        f.write(json.dumps(counts))
     
 
 if __name__ == "__main__":
